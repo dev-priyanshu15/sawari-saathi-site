@@ -84,3 +84,14 @@ footer{border-top:1px solid var(--line);padding:40px 0;color:var(--muted);font-s
 .faq p{color:var(--muted);padding:0 0 14px}
 .why{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
 @media(max-width:760px){.hero-wrap{grid-template-columns:1fr;text-align:center}.hero-wrap .cta,.trust{justify-content:center}}
+
+/* --- why-better + lang --- */
+.langsel{background:var(--surface2);color:var(--text);border:1px solid var(--line);border-radius:999px;padding:7px 12px;font-size:14px;font-weight:600;margin-left:22px}
+.cmp{max-width:720px;margin:0 auto;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.cmp .row{display:grid;grid-template-columns:1.6fr 1fr 1fr;align-items:center}
+.cmp .row>div{padding:14px 16px;border-top:1px solid var(--line);font-size:15px}
+.cmp .row:first-child>div{border-top:0;font-weight:800;background:var(--surface2)}
+.cmp .us{color:var(--ok);font-weight:700;text-align:center}
+.cmp .them{color:var(--muted);text-align:center}
+.cmp .lbl{color:var(--text)}
+@media(max-width:600px){.cmp .row{grid-template-columns:1.4fr .8fr .8fr}.cmp .row>div{padding:11px 10px;font-size:13px}.langsel{margin-left:10px}}
