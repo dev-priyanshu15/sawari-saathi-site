@@ -1,24 +1,80 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Privacy Policy — Dabao Clicker</title><link rel="stylesheet" href="style.css"></head><body>
-<header><div class="wrap"><nav><a class="brand" href="index.html"><span class="dot"></span> Dabao Clicker</a><div class="navlinks"><a href="index.html#features">Features</a><a href="index.html#pricing">Pricing</a><a href="index.html#support">Support</a><a href="https://github.com/dev-priyanshu15/dabao-clicker-builds/releases/latest">Download</a></div></nav></div></header>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Privacy Policy — Sawari Saathi</title><link rel="stylesheet" href="style.css"></head><body>
+<header><div class="wrap"><nav><a class="brand" href="index.html"><span class="dot"></span> Sawari Saathi</a><div class="navlinks"><a href="index.html#features">Features</a><a href="index.html#pricing">Pricing</a><a href="index.html#support">Support</a><a href="https://github.com/dev-priyanshu15/dabao-clicker-builds/releases/latest">Download</a></div></nav></div></header>
 <main class="wrap legal">
 <h1>Privacy Policy</h1>
-<p>Last updated: 29 November 2026. This policy explains what Dabao Clicker ("the app", "we") collects and how it is used.</p>
-<h2>What the app reads</h2>
-<p>When you switch it on, the app uses Android's Accessibility service to read the booking card shown by your driver app (such as Rapido Captain): fare, pickup and trip distance, pickup and drop area, booking type and any label on the booking. It reads only the driver apps you enable, and only while the app is switched on.</p>
-<h2>What stays on your phone</h2>
-<p>Booking details are processed on your device and are not sold. Phone numbers, OTPs and payment details that appear on a booking are removed before anything is saved on the phone.</p>
-<h2>What we store</h2>
+<p>Last updated: 25 December 2026. This policy explains exactly what <b>Sawari Saathi</b> ("the app", "we") reads, what it keeps, and what it never touches. Sawari Saathi is an independent driver productivity and screen‑assist utility that helps you respond to Rapido booking cards faster, by rules you set.</p>
+
+<h2>1. The accessibility permission, in plain terms</h2>
+<p>To read a booking card, Sawari Saathi uses Android's Accessibility service, in the way Google Play allows for rule‑based automation. The app shows what it reads and asks for your consent before it is switched on, and you can switch it off at any time from your phone's Settings, which stops the app completely.</p>
+<p>That permission is broad, so we restrict it <b>in code, not just in policy</b>. The service is configured to read only the <b>Rapido driver app</b> (<code>com.rapido.rider</code>), and while it is switched off it listens to nothing. It does not declare itself an accessibility tool, it does not hide itself, and it never changes what Rapido shows you.</p>
+
+<h2>2. What we never read, even inside Rapido</h2>
+<p>A driver app shows more than a booking card. Before anything is saved or sent, the following are removed on your phone by the app's redaction step:</p>
 <ul>
-<li><b>Account:</b> the email you sign in with, to identify your account and your plan.</li>
-<li><b>Plan &amp; usage:</b> your current plan, its expiry, and a count of accepted rides, to run your subscription.</li>
-<li><b>Payments:</b> processed by our payment provider (Razorpay). We do not store your card or UPI credentials.</li>
+<li>One‑time passwords and verification codes</li>
+<li>Card, account and other long numbers</li>
+<li>Phone numbers — yours and your customers'</li>
+<li>Email addresses and UPI IDs</li>
+<li>PIN codes and long tokens that could be credentials</li>
 </ul>
-<h2>Permissions</h2>
-<p>Accessibility permission is required to read the booking card and tap Accept. You can turn it off at any time in your phone's Settings, which stops the app completely. The app does not hide itself and does not change what your ride app shows.</p>
-<h2>Your rights</h2>
-<p>You can stop using the app and withdraw consent at any time from the in-app Checks screen. To delete your account data, contact us at the email below.</p>
-<h2>Contact</h2>
-<p>Questions about privacy: <a href="mailto:s.priyanshu.coder1@gmail.com">s.priyanshu.coder1@gmail.com</a></p>
-<div class="disclaimer">This is a general template. Have it reviewed by a professional before public release, and fill in your legal business name and address.</div>
+<p>The app does not read your SMS or your notifications, and it never reads the screen of any app other than Rapido.</p>
+
+<h2>3. What stays on your phone</h2>
+<ul>
+<li>Your rules and settings (fare, distance, ride type and similar choices)</li>
+<li>Your decision history — which bookings were accepted or declined, and why</li>
+<li>Booking details from the cards you were shown, processed on your device to apply your rules</li>
+</ul>
+<p>These are kept in the app's private storage, where other apps cannot read them, and are deleted when you uninstall. The app's own backup is disabled, so this data is not copied off the device automatically.</p>
+
+<h2>4. What we send to our server</h2>
+<p>Only the following leaves your phone:</p>
+<ul>
+<li><b>Your mobile number</b> — this identifies your subscription and signs you in.</li>
+<li><b>Subscription &amp; usage:</b> your current plan and its expiry, and <b>counts</b> — how many bookings were seen, accepted or declined, with the engine's decision and timing. Numbers only, no booking details.</li>
+<li><b>Diagnostic snapshots:</b> when an offer screen appears, the app may upload a <b>redacted, structure‑only</b> snapshot of the screen's layout — element ids, classes, positions and on/off flags — so a tap failure can be fixed from the real screen. Every text has already been stripped on your phone, so <b>pickup and drop addresses, fares and names are never sent</b> — only the structure. These uploads are rate‑limited, de‑duplicated and capped.</li>
+<li><b>Device &amp; app info:</b> an Android ID, your app version and Android version, and the Rapido app's package and version — to bind your subscription to one device and to support you.</li>
+<li><b>Payment reference</b> and amount, handled by our payment provider, to confirm your plan.</li>
+</ul>
+
+<h2>5. What we never send</h2>
+<ul>
+<li><b>Your location.</b> The app requests <b>no location permission at all</b> and never tracks where you are or where you drive.</li>
+<li>Customer phone numbers.</li>
+<li>Screen content from any app other than Rapido.</li>
+<li>Pickup or drop addresses, customer names, or individual fares.</li>
+<li>Your advertising ID — the app does not use it, and the permission is removed from the build.</li>
+</ul>
+
+<h2>6. Payments</h2>
+<p>Payments are processed securely by our payment provider (Razorpay, and PhonePe where offered). We do <b>not</b> store your card, UPI or bank credentials on our servers — we receive only a confirmation and a reference needed to credit your plan.</p>
+
+<h2>7. Your safety</h2>
+<p>We will <b>never</b> ask for your OTP, UPI PIN, password, card number or bank details — not on a call, not on WhatsApp, not in the app. Anyone who asks is not us. If something you type to our support looks like a one‑time code, a PIN or a card number, the app will not send it. You pay only inside the app or on our payment page — we never ask you to pay anyone over a phone call.</p>
+
+<h2>8. Permissions we use</h2>
+<ul>
+<li><b>Accessibility</b> — to read the Rapido booking card and tap Accept, by your rules. Switch it off any time in Settings.</li>
+<li><b>Internet &amp; network state</b> — to run your subscription and best‑effort diagnostics.</li>
+<li><b>Wake lock</b> — to briefly wake the screen to accept a booking.</li>
+<li>No location, no advertising ID, no notification access. (A sideload build may send a login SMS from your phone; the Google Play build requests no SMS permission.)</li>
+</ul>
+
+<h2>9. How long we keep things</h2>
+<p>Account and subscription records: while your account exists, plus what tax rules require. Usage counts and diagnostics: a limited period, then deleted. Support conversations: a reasonable period for our records.</p>
+
+<h2>10. Your rights</h2>
+<p>You can withdraw consent at any time from the in‑app Checks screen, or by turning off accessibility in Settings. To get a copy of what we hold, correct it, or delete your account data, contact us below — we remove your personal data except what we must keep for accounting.</p>
+
+<h2>11. Who else sees it</h2>
+<p>We do not sell your data, we do not share it with advertisers, and we never send it to Rapido. A few service providers handle parts of it only to do their job: our payment provider (your mobile number and the amount, to take payment), and our hosting and database provider, which stores your subscription and diagnostic data.</p>
+
+<h2>12. Contact</h2>
+<p>
+Sawari Saathi — operated by Priyanshu Singh (sole proprietor)<br>
+Udyam Registration: UDYAM‑JH‑20‑0154309 · Ranchi, Jharkhand, India<br>
+Email: <a href="mailto:s.priyanshu.coder1@gmail.com">s.priyanshu.coder1@gmail.com</a> · Phone/WhatsApp: <a href="tel:+919693271783">+91 96932 71783</a>
+</p>
+<p class="disclaimer">Rapido is a trademark of its respective owner and is named here only to identify compatibility (nominative fair use). Sawari Saathi is an independent utility and is not affiliated with, endorsed by or sponsored by Rapido.</p>
 </main>
-<footer><div class="wrap"><p><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="refund.html">Refund</a> · <a href="mailto:s.priyanshu.coder1@gmail.com">Contact</a></p><p style="margin-top:10px">© 2026 Dabao Clicker. Operated by [Your name / business name], India.</p></div></footer></body></html>
+<footer><div class="wrap"><p><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="refund.html">Refund</a> · <a href="mailto:s.priyanshu.coder1@gmail.com">Contact</a></p><p style="margin-top:10px">© 2026 Sawari Saathi. Operated by Priyanshu Singh (proprietor), India.</p></div></footer></body></html>
