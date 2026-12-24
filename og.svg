@@ -15,11 +15,16 @@
   </defs>
   <rect width="1200" height="630" fill="url(#bg)"/>
   <rect width="1200" height="630" fill="url(#glow)"/>
-  <g transform="translate(80,110)">
-    <rect width="96" height="96" rx="22" fill="#0B1220"/>
-    <ellipse cx="48" cy="64" rx="27" ry="10" fill="#E9820F"/>
-    <path d="M51 20 L33 54 h14 l-5 22 L63 40 h-14 z" fill="#2FBE78" stroke="#0B1220" stroke-width="2.4" stroke-linejoin="round"/>
-    <text x="118" y="66" font-family="Arial,Helvetica,sans-serif" font-size="46" font-weight="800" fill="#EDEFF4">Sawari Saathi</text>
+  <g transform="translate(80,104)">
+    <rect width="104" height="104" rx="24" fill="#0F0D0C"/>
+    <g transform="scale(0.963)"><g transform="translate(21,21) scale(0.66)">
+      <path fill="#C25300" d="M14,73 a36,15 0 1,0 72,0 a36,15 0 1,0 -72,0 Z"/>
+      <path fill="#FF7A1A" d="M14,65 a36,15 0 1,0 72,0 a36,15 0 1,0 -72,0 Z"/>
+      <path fill="#FFF8F0" stroke="#0F0D0C" stroke-width="3.5" d="M44,62 C40,54 42,44 50,42 L76,8 L92,18 L62,56 C58,63 48,66 44,62 Z"/>
+      <path fill="#34C77B" d="M26,30 L34,30 L30,38 L38,38 L24,52 L28,42 L21,42 Z"/>
+      <path fill="none" stroke="#34C77B" stroke-width="3.5" d="M66,64 L76,70 M36,70 L28,76"/>
+    </g></g>
+    <text x="128" y="68" font-family="Arial,Helvetica,sans-serif" font-size="48" font-weight="800" fill="#EDEFF4">Sawari Saathi</text>
   </g>
   <text x="80" y="330" font-family="Arial,Helvetica,sans-serif" font-size="68" font-weight="800" fill="#ffffff">Accept only the rides</text>
   <text x="80" y="408" font-family="Arial,Helvetica,sans-serif" font-size="68" font-weight="800" fill="url(#g)">that match your rules.</text>
