@@ -95,3 +95,52 @@ footer{border-top:1px solid var(--line);padding:40px 0;color:var(--muted);font-s
 .cmp .them{color:var(--muted);text-align:center}
 .cmp .lbl{color:var(--text)}
 @media(max-width:600px){.cmp .row{grid-template-columns:1.4fr .8fr .8fr}.cmp .row>div{padding:11px 10px;font-size:13px}.langsel{margin-left:10px}}
+
+/* --- multi-page additions --- */
+.section h1{font-size:34px;font-weight:800;letter-spacing:-.01em;text-align:center;margin-bottom:8px}
+.section.alt{background:#12161D}
+.crumbs{color:var(--muted);font-size:13px;padding:18px 0 0}
+.crumbs a{color:var(--muted)}
+.btn.big{font-size:18px;padding:18px 42px}
+.meta-line{color:var(--muted);font-size:14px;margin-top:14px;text-align:center}
+.appicon{display:flex;justify-content:center;margin-bottom:12px}
+.steps .step::before{display:none}
+.step .num{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:10px;background:var(--primary);color:var(--primary-ink);font-weight:800;font-size:17px;margin-bottom:12px}
+.step h3{font-size:17px;margin-bottom:6px}
+.step p{color:var(--muted);font-size:15px}
+@media(max-width:600px){.section h1{font-size:28px}.hero h1{font-size:34px}}
+
+/* ===== premium polish ===== */
+:root{--grad:linear-gradient(135deg,#5B7CFA,#8A6CF0);}
+body{background:
+  radial-gradient(1100px 520px at 82% -8%, rgba(91,124,250,.18), transparent 60%),
+  radial-gradient(900px 520px at -10% 8%, rgba(47,190,120,.10), transparent 55%),
+  var(--bg);
+  background-attachment:fixed}
+.btn{background:var(--grad);box-shadow:0 10px 26px -10px rgba(91,124,250,.65);transition:transform .15s ease,box-shadow .15s ease,filter .15s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 18px 34px -10px rgba(91,124,250,.8);filter:none}
+.btn.ghost{background:transparent;box-shadow:none}
+.btn.ghost:hover{background:rgba(91,124,250,.12)}
+.btn.big{box-shadow:0 16px 38px -12px rgba(91,124,250,.8)}
+.brand .dot{background:var(--grad);box-shadow:0 6px 16px -6px rgba(91,124,250,.8)}
+.section h1,.section h2{background:linear-gradient(180deg,#ffffff,#c3cde6);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero-wrap h1{background:linear-gradient(180deg,#ffffff,#b7c3e2);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.card{background:linear-gradient(180deg,rgba(32,38,50,.72),rgba(22,26,34,.72));transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease}
+.card:hover{transform:translateY(-4px);border-color:var(--primary);box-shadow:0 20px 44px -18px rgba(91,124,250,.55)}
+.ficon{background:var(--grad);box-shadow:0 10px 22px -10px rgba(91,124,250,.8)}
+.ficon svg{stroke:#fff}
+.step{transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease}
+.step:hover{transform:translateY(-4px);border-color:var(--primary);box-shadow:0 20px 44px -18px rgba(91,124,250,.5)}
+.step .num{background:var(--grad);box-shadow:0 8px 18px -8px rgba(91,124,250,.8)}
+.plan{transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
+.plan:hover{transform:translateY(-4px);border-color:var(--primary)}
+.plan.pop{background:linear-gradient(180deg,rgba(91,124,250,.16),rgba(22,26,34,.6))}
+.plan .price{background:var(--grad);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.badge{box-shadow:inset 0 0 0 1px rgba(47,190,120,.35)}
+.phone{box-shadow:0 34px 90px -24px rgba(91,124,250,.5),0 10px 30px rgba(0,0,0,.5)}
+.appicon svg{filter:drop-shadow(0 14px 30px rgba(233,130,15,.45))}
+.cmp{box-shadow:0 20px 60px -30px rgba(91,124,250,.5)}
+.cmp .us{text-shadow:0 0 14px rgba(47,190,120,.35)}
+.disclaimer{background:linear-gradient(180deg,rgba(30,35,45,.6),rgba(22,26,34,.6))}
+.crumbs a:hover{color:var(--text)}
+.brand .logo{width:30px;height:30px;border-radius:8px;display:inline-block;vertical-align:middle;box-shadow:0 4px 14px -4px rgba(0,0,0,.6)}

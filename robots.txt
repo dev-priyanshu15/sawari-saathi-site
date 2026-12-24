@@ -1,0 +1,17 @@
+# Sawari Saathi — https://sawari-saathi-site.vercel.app
+User-agent: *
+Allow: /
+
+# AI / answer engines are welcome to read this site
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://sawari-saathi-site.vercel.app/sitemap.xml

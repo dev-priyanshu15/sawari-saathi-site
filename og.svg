@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0E1116"/>
+      <stop offset="1" stop-color="#161A22"/>
+    </linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5B7CFA"/>
+      <stop offset="1" stop-color="#8A6CF0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.8" cy="0.1" r="0.7">
+      <stop offset="0" stop-color="#5B7CFA" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#5B7CFA" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <g transform="translate(80,110)">
+    <rect width="96" height="96" rx="22" fill="#0B1220"/>
+    <ellipse cx="48" cy="64" rx="27" ry="10" fill="#E9820F"/>
+    <path d="M51 20 L33 54 h14 l-5 22 L63 40 h-14 z" fill="#2FBE78" stroke="#0B1220" stroke-width="2.4" stroke-linejoin="round"/>
+    <text x="118" y="66" font-family="Arial,Helvetica,sans-serif" font-size="46" font-weight="800" fill="#EDEFF4">Sawari Saathi</text>
+  </g>
+  <text x="80" y="330" font-family="Arial,Helvetica,sans-serif" font-size="68" font-weight="800" fill="#ffffff">Accept only the rides</text>
+  <text x="80" y="408" font-family="Arial,Helvetica,sans-serif" font-size="68" font-weight="800" fill="url(#g)">that match your rules.</text>
+  <text x="80" y="480" font-family="Arial,Helvetica,sans-serif" font-size="32" fill="#98A1B2">Independent ride filter for Rapido captains · First 10 rides free</text>
+  <g transform="translate(80,520)">
+    <rect width="300" height="64" rx="32" fill="url(#g)"/>
+    <text x="150" y="42" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="700" fill="#0A1130">Download for Android</text>
+  </g>
+  <g transform="translate(760,150)" opacity="0.96">
+    <rect x="0" y="0" width="360" height="340" rx="28" fill="#161A22" stroke="#323845" stroke-width="2"/>
+    <g transform="translate(26,30)">
+      <rect width="308" height="86" rx="16" fill="#1E232D" stroke="#323845"/>
+      <text x="20" y="42" font-family="Arial" font-size="30" font-weight="800" fill="#EDEFF4">₹138</text>
+      <rect x="208" y="22" width="90" height="34" rx="17" fill="rgba(47,190,120,0.18)"/>
+      <text x="253" y="45" text-anchor="middle" font-family="Arial" font-size="18" font-weight="800" fill="#2FBE78">ACCEPT</text>
+      <text x="20" y="70" font-family="Arial" font-size="17" fill="#98A1B2">Auto · pickup 1.2 km · trip 6 km</text>
+    </g>
+    <g transform="translate(26,132)">
+      <rect width="308" height="86" rx="16" fill="#1E232D" stroke="#323845"/>
+      <text x="20" y="42" font-family="Arial" font-size="30" font-weight="800" fill="#EDEFF4">₹42</text>
+      <rect x="214" y="22" width="84" height="34" rx="17" fill="rgba(240,85,95,0.16)"/>
+      <text x="256" y="45" text-anchor="middle" font-family="Arial" font-size="18" font-weight="800" fill="#F0555F">SKIP</text>
+      <text x="20" y="70" font-family="Arial" font-size="17" fill="#98A1B2">Below your ₹60 minimum</text>
+    </g>
+    <g transform="translate(26,234)">
+      <rect width="308" height="86" rx="16" fill="#1E232D" stroke="#323845"/>
+      <text x="20" y="42" font-family="Arial" font-size="30" font-weight="800" fill="#EDEFF4">₹240</text>
+      <rect x="208" y="22" width="90" height="34" rx="17" fill="rgba(47,190,120,0.18)"/>
+      <text x="253" y="45" text-anchor="middle" font-family="Arial" font-size="18" font-weight="800" fill="#2FBE78">ACCEPT</text>
+      <text x="20" y="70" font-family="Arial" font-size="17" fill="#98A1B2">Cab · goes toward home</text>
+    </g>
+  </g>
+</svg>

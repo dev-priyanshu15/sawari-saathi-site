@@ -1,0 +1,4 @@
+.vercel
+
+# APK is deployed via Vercel, not committed
+app/*.apk

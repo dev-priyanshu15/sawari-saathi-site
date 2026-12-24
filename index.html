@@ -3,19 +3,41 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Sawari Saathi — Accept only the rides that match your rules</title>
-<meta name="description" content="Sawari Saathi is an independent utility for ride-hailing drivers. Set your rules once; it reads each ride offer and accepts only the ones that match. First 10 rides free. Available in many languages.">
-<link rel="stylesheet" href="style.css">
+<title>Sawari Saathi — Rapido ride filter &amp; auto-accept for drivers</title>
+<meta name="description" content="Sawari Saathi is an independent ride filter for Rapido captains. Set your rules once — fare, trip distance, pickup distance, vehicle type and direction — and it accepts only the rides that pay. First 10 rides free. Works in many Indian languages.">
+<meta name="keywords" content="Rapido auto accept, ride filter app, Rapido captain, auto accept rides, driver earnings, booking filter, ride auto accept Rapido, Rapido auto booking">
+<link rel="canonical" href="https://sawari-saathi-site.vercel.app/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0B1220">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sawari Saathi">
+<meta property="og:locale" content="en_IN">
+<meta property="og:locale:alternate" content="hi_IN">
+<meta property="og:title" content="Sawari Saathi — Rapido ride filter &amp; auto-accept for drivers">
+<meta property="og:description" content="Set your rules once and accept only the rides that pay. First 10 rides free. On-device and private.">
+<meta property="og:url" content="https://sawari-saathi-site.vercel.app/">
+<meta property="og:image" content="https://sawari-saathi-site.vercel.app/og.svg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Sawari Saathi — Rapido ride filter for drivers">
+<meta name="twitter:description" content="Accept only the rides that match your rules. First 10 rides free.">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {"@type":"Organization","@id":"https://sawari-saathi-site.vercel.app/#org","name":"Sawari Saathi","url":"https://sawari-saathi-site.vercel.app/","logo":"https://sawari-saathi-site.vercel.app/favicon.svg","email":"s.priyanshu.coder1@gmail.com","founder":{"@type":"Person","name":"Priyanshu Singh"},"areaServed":"IN"},
+ {"@type":"WebSite","@id":"https://sawari-saathi-site.vercel.app/#website","url":"https://sawari-saathi-site.vercel.app/","name":"Sawari Saathi","publisher":{"@id":"https://sawari-saathi-site.vercel.app/#org"},"inLanguage":["en-IN","hi-IN"]},
+ {"@type":"SoftwareApplication","name":"Sawari Saathi","operatingSystem":"Android 8.0 and up","applicationCategory":"UtilitiesApplication","description":"An independent ride filter for Rapido captains. Set your rules once and accept only the rides that match.","downloadUrl":"https://sawari-saathi-site.vercel.app/app/sawari-saathi.apk","url":"https://sawari-saathi-site.vercel.app/","offers":{"@type":"Offer","price":"0","priceCurrency":"INR","description":"First 10 rides free, then prepaid plans from ₹8/day"}}
+]}
+</script>
 </head>
 <body>
 <header><div class="wrap"><nav>
-  <a class="brand" href="/"><span class="dot"></span> Sawari Saathi</a>
+  <a class="brand" href="/"><img src="/favicon.svg" alt="Sawari Saathi logo" class="logo" width="30" height="30"> Sawari Saathi</a>
   <div class="navlinks">
-    <a href="#features" data-i18n="nav_features">Features</a>
-    <a href="#why" data-i18n="nav_why">Why Sawari Saathi</a>
-    <a href="#pricing" data-i18n="nav_pricing">Pricing</a>
-    <a href="#faq" data-i18n="nav_faq">FAQ</a>
-    <a href="https://github.com/dev-priyanshu15/dabao-clicker-builds/releases/latest" data-i18n="nav_download">Download</a>
+    <a href="/features.html" data-i18n="nav_features">Features</a>
+    <a href="/why.html" data-i18n="nav_why">Why Sawari Saathi</a>
+    <a href="/pricing.html" data-i18n="nav_pricing">Pricing</a>
+    <a href="/faq.html" data-i18n="nav_faq">FAQ</a>
+    <a href="/download.html" data-i18n="nav_download">Download</a>
     <select class="langsel" id="lang" aria-label="Language">
       <option value="en">English</option>
       <option value="hi">हिन्दी</option>
@@ -29,10 +51,10 @@
   <div>
     <span class="badge" data-i18n="hero_badge">First 10 rides free · no payment</span>
     <h1 data-i18n="hero_h1">Accept only the rides that match your rules.</h1>
-    <p class="sub" data-i18n="hero_sub">Sawari Saathi reads each ride offer on your driver app and taps Accept only when the booking matches the rules you set — fare, distance, direction and more. Skip the rides that cost you; take the ones that earn.</p>
+    <p class="sub" data-i18n="hero_sub">Sawari Saathi reads each Rapido ride offer on your screen and taps Accept only when the booking matches the rules you set — fare, trip distance, pickup distance and direction. Skip the rides that cost you; take the ones that earn.</p>
     <div class="cta">
-      <a class="btn" href="https://github.com/dev-priyanshu15/dabao-clicker-builds/releases/latest" data-i18n="hero_download">Download app</a>
-      <a class="btn ghost" href="#how" data-i18n="hero_how">See how it works</a>
+      <a class="btn" href="/app/sawari-saathi.apk" download data-i18n="hero_download">Download app</a>
+      <a class="btn ghost" href="/features.html" data-i18n="hero_how">See how it works</a>
     </div>
     <div class="trust">
       <span><svg viewBox="0 0 24 24" fill="none" stroke="#2FBE78" stroke-width="2"><path d="M12 2l8 4v6c0 5-3.4 8.5-8 10-4.6-1.5-8-5-8-10V6z"/><path d="M9 12l2 2 4-4"/></svg><span data-i18n="trust_private">On-device, private</span></span>
@@ -48,85 +70,62 @@
 </section>
 </div>
 
-<section class="section" id="features"><div class="wrap">
-  <h2 data-i18n="feat_h">Your rules, your rides</h2>
-  <p class="lead" data-i18n="feat_lead">Set these once. Sawari Saathi checks every offer against them and decides in a blink.</p>
+<section class="section" id="highlights"><div class="wrap">
+  <h2 data-i18n="hl_h">Built for Rapido captains who want to earn more</h2>
+  <p class="lead" data-i18n="hl_lead">A simple, honest filter that sits beside your driver app and takes only the bookings worth your time.</p>
   <div class="grid">
-    <div class="card"><div class="ficon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><rect x="3" y="7" width="18" height="12" rx="2"/><path d="M8 7V5h8v2"/></svg></div><h3 data-i18n="f1h">Booking type</h3><p data-i18n="f1p">Take only auto, cab, bike or parcel — whichever you choose.</p></div>
-    <div class="card"><div class="ficon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M4 12h16M4 12l4-4M4 12l4 4M20 12l-4-4M20 12l-4 4"/></svg></div><h3 data-i18n="f2h">Trip distance</h3><p data-i18n="f2p">Accept rides within the distance range you prefer.</p></div>
-    <div class="card"><div class="ficon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 21s7-6 7-11a7 7 0 1 0-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div><h3 data-i18n="f3h">Pickup distance</h3><p data-i18n="f3p">Skip offers where the pickup is too far from you.</p></div>
-    <div class="card"><div class="ficon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M9.5 9.5a2.5 2 0 0 1 5 0c0 2-5 1-5 3a2.5 2 0 0 0 5 0"/></svg></div><h3 data-i18n="f4h">Minimum earning</h3><p data-i18n="f4p">Only take rides that meet your minimum fare or tip.</p></div>
-    <div class="card"><div class="ficon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M5 5l14 14"/></svg></div><h3 data-i18n="f5h">Avoid areas</h3><p data-i18n="f5p">Block pickups or drops in areas you want to avoid.</p></div>
-    <div class="card"><div class="ficon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M3 11l9-8 9 8M5 10v10h14V10M10 20v-6h4v6"/></svg></div><h3 data-i18n="f6h">Go-home rides</h3><p data-i18n="f6p">Let long rides toward your home through, any area.</p></div>
-    <div class="card"><div class="ficon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg></div><h3 data-i18n="f7h">Monitor mode</h3><p data-i18n="f7p">Watch what it would do first — it never taps until you switch to Active.</p></div>
-    <div class="card"><div class="ficon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 3l7 4v5c0 4-3 7-7 8-4-1-7-4-7-8V7z"/></svg></div><h3 data-i18n="f8h">Your choice stays</h3><p data-i18n="f8p">It only follows the rules you set. It makes no decisions of its own.</p></div>
+    <div class="card"><div class="ficon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg></div><h3 data-i18n="hl1h">First 10 rides free</h3><p data-i18n="hl1p">Try it on real Rapido rides before you pay a rupee — no card, no payment.</p></div>
+    <div class="card"><div class="ficon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><rect x="3" y="7" width="18" height="12" rx="2"/><path d="M8 7V5h8v2"/></svg></div><h3 data-i18n="hl2h">Your rules decide</h3><p data-i18n="hl2p">Fare, trip distance, pickup distance, direction and vehicle type — you set them, it follows.</p></div>
+    <div class="card"><div class="ficon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 2l8 4v6c0 5-3.4 8.5-8 10-4.6-1.5-8-5-8-10V6z"/><path d="M9 12l2 2 4-4"/></svg></div><h3 data-i18n="hl3h">Private by design</h3><p data-i18n="hl3p">Booking details are cleaned on your phone. No location access, nothing sold to anyone.</p></div>
+    <div class="card"><div class="ficon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M9.5 9.5a2.5 2 0 0 1 5 0c0 2-5 1-5 3a2.5 2 0 0 0 5 0"/></svg></div><h3 data-i18n="hl4h">In your language</h3><p data-i18n="hl4p">Works in many Indian languages. Watch it in Monitor mode first — it never taps until you switch to Active.</p></div>
   </div>
 </div></section>
 
-<section class="section" id="how"><div class="wrap">
+<section class="section alt" id="steps"><div class="wrap">
   <h2 data-i18n="how_h">Start in 3 steps</h2>
   <p class="lead" data-i18n="how_lead">A few minutes to set up, then it works while your phone is mounted.</p>
   <div class="steps">
-    <div class="step"><h3 data-i18n="s1h">Sign in</h3><p data-i18n="s1p">Install the app, agree to the terms and sign in with your email.</p></div>
-    <div class="step"><h3 data-i18n="s2h">Set your rules</h3><p data-i18n="s2p">Choose booking types, distance, minimum earning and areas with simple sliders and switches.</p></div>
-    <div class="step"><h3 data-i18n="s3h">Turn it on</h3><p data-i18n="s3p">Mount your phone, switch to Active, and open your driver app. Sawari Saathi does the rest.</p></div>
+    <div class="step"><div class="ficon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M9 12l2 2 4-4"/></svg></div><span class="num" data-i18n="s_n1">1</span><h3 data-i18n="s1h">Install &amp; sign in</h3><p data-i18n="s1p">Install the app, agree to the terms and sign in with your mobile number.</p></div>
+    <div class="step"><div class="ficon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M4 6h16M4 12h10M4 18h7"/><circle cx="18" cy="12" r="2"/><circle cx="15" cy="18" r="2"/></svg></div><span class="num" data-i18n="s_n2">2</span><h3 data-i18n="s2h">Set your rules</h3><p data-i18n="s2p">Choose booking types, trip and pickup distance, minimum earning and areas with simple sliders and switches.</p></div>
+    <div class="step"><div class="ficon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l3 2"/></svg></div><span class="num" data-i18n="s_n3">3</span><h3 data-i18n="s3h">Turn it on</h3><p data-i18n="s3p">Mount your phone, switch to Active and open Rapido. Sawari Saathi reads each offer and accepts the right ones.</p></div>
+  </div>
+  <div class="cta" style="justify-content:center;margin-top:28px">
+    <a class="btn" href="/app/sawari-saathi.apk" download data-i18n="hl_dl">Download for Android</a>
+    <a class="btn ghost" href="/features.html" data-i18n="hl_feat">All features</a>
   </div>
 </div></section>
 
-<section class="section" id="why"><div class="wrap">
-  <h2 data-i18n="why_h">Why drivers choose Sawari Saathi</h2>
-  <p class="lead" data-i18n="why_lead">Honest, private and in your language — the way a driver's tool should be.</p>
-  <div class="cmp">
-    <div class="row"><div data-i18n="cmp_head">What matters</div><div class="us">Sawari Saathi</div><div class="them" data-i18n="cmp_others">Many apps</div></div>
-    <div class="row"><div class="lbl" data-i18n="cmp1">Try free before paying (10 rides)</div><div class="us">✓</div><div class="them" data-i18n="cmp_varies">Varies</div></div>
-    <div class="row"><div class="lbl" data-i18n="cmp2">Clear per-vehicle pricing, no hidden charges</div><div class="us">✓</div><div class="them" data-i18n="cmp_varies2">Varies</div></div>
-    <div class="row"><div class="lbl" data-i18n="cmp3">Your booking data stays on your phone</div><div class="us">✓</div><div class="them" data-i18n="cmp_varies3">Varies</div></div>
-    <div class="row"><div class="lbl" data-i18n="cmp4">Monitor mode — test safely before it taps</div><div class="us">✓</div><div class="them" data-i18n="cmp_varies4">Varies</div></div>
-    <div class="row"><div class="lbl" data-i18n="cmp5">Never hides itself from you</div><div class="us">✓</div><div class="them" data-i18n="cmp_varies5">Varies</div></div>
-    <div class="row"><div class="lbl" data-i18n="cmp6">Works in many Indian languages</div><div class="us">✓</div><div class="them" data-i18n="cmp_varies6">Varies</div></div>
+<section class="section" id="trustband"><div class="wrap">
+  <h2 data-i18n="tb_h">Honest, private, and in your control</h2>
+  <div class="grid">
+    <div class="card"><div class="ficon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg></div><h3 data-i18n="tb1h">Monitor mode</h3><p data-i18n="tb1p">Watch what it would accept or skip — and why — before it ever taps. Switch to Active only when you trust it.</p></div>
+    <div class="card"><div class="ficon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M5 5l14 14"/></svg></div><h3 data-i18n="tb2h">No hidden data</h3><p data-i18n="tb2p">It reads only the booking card while on. Phone numbers, OTPs and payment details are removed before anything is stored.</p></div>
+    <div class="card"><div class="ficon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></div><h3 data-i18n="tb3h">Pauses while you pay</h3><p data-i18n="tb3p">When you buy a plan, it steps aside so your payment apps work normally. No card is saved, no auto-renewal.</p></div>
+    <div class="card"><div class="ficon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg></div><h3 data-i18n="tb4h">Off whenever you want</h3><p data-i18n="tb4p">Turn it off any time from your phone's Accessibility settings or the in-app Checks screen. It then does nothing.</p></div>
   </div>
 </div></section>
 
-<section class="section" id="pricing"><div class="wrap">
-  <h2 data-i18n="price_h">Simple pricing</h2>
-  <p class="lead" data-i18n="price_lead">Your first 10 rides are free. After that, pick a plan for your vehicle.</p>
-  <div class="plans">
-    <div class="plan"><h3 data-i18n="plan_auto">Auto</h3><div class="pricerow"><span data-i18n="per_day">Per day</span><b>₹3</b></div><div class="pricerow"><span data-i18n="per_month">Per month</span><b>₹69</b></div><div class="pricerow"><span data-i18n="per_year">Per year</span><b>₹799</b></div></div>
-    <div class="plan pop"><span class="tag" data-i18n="plan_tag">Most rides</span><h3 data-i18n="plan_cab">Cab</h3><div class="pricerow"><span data-i18n="per_day2">Per day</span><b>₹5</b></div><div class="pricerow"><span data-i18n="per_month2">Per month</span><b>₹99</b></div><div class="pricerow"><span data-i18n="per_year2">Per year</span><b>₹1049</b></div></div>
-    <div class="plan"><span class="tag" style="background:var(--ok)" data-i18n="plan_free">Free</span><h3 data-i18n="plan_trial">Free trial</h3><div class="price" data-i18n="plan_10">10 rides</div><div class="per" data-i18n="plan_nocard">No payment, no card</div></div>
-  </div>
-  <p class="note" data-i18n="price_note">Plans are valid for their period and expire automatically. No auto-renewal, no saved card. Prices include applicable taxes. Payments are processed securely by Razorpay.</p>
-</div></section>
-
-<section class="section" id="faq"><div class="wrap">
-  <h2 data-i18n="faq_h">Frequently asked</h2>
-  <div class="faq" style="max-width:760px;margin:0 auto">
-    <details><summary data-i18n="q1">Is Sawari Saathi affiliated with Rapido?</summary><p data-i18n="a1">No. It is an independent utility, not owned by or affiliated with Rapido or any ride-hailing company. Trademarks belong to their owners and are used only to describe compatibility.</p></details>
-    <details><summary data-i18n="q2">Does it read my personal data?</summary><p data-i18n="a2">It reads only the booking card while switched on, and only from the driver apps you enable. Phone numbers, OTPs and payment details are removed before anything is saved on the phone.</p></details>
-    <details><summary data-i18n="q3">How does payment work?</summary><p data-i18n="a3">Your first 10 rides are free. After that you pick a plan and pay securely through Razorpay. No card is saved and plans do not auto-renew.</p></details>
-    <details><summary data-i18n="q4">Can I get a refund?</summary><p data-i18n="a4">Plans unlock access immediately so they are generally non-refundable, but if you were charged in error or a payment failed, email us and we will verify and refund genuine cases. See our Refund Policy.</p></details>
-    <details><summary data-i18n="q5">Can I turn it off?</summary><p data-i18n="a5">Yes, any time — from your phone's Accessibility settings or the in-app Checks screen. It then does nothing.</p></details>
+<section class="section alt" id="cta"><div class="wrap" style="text-align:center">
+  <h2 data-i18n="cta_h">Start with 10 free rides</h2>
+  <p class="lead" data-i18n="cta_p">Download Sawari Saathi, set your rules in minutes, and keep only the rides that pay.</p>
+  <div class="cta" style="justify-content:center">
+    <a class="btn" href="/app/sawari-saathi.apk" download data-i18n="hero_download">Download app</a>
+    <a class="btn ghost" href="/pricing.html" data-i18n="hl_price">See pricing</a>
   </div>
 </div></section>
 
-<section class="section" id="support"><div class="wrap">
-  <h2 data-i18n="sup_h">Support</h2>
-  <p class="lead" data-i18n="sup_lead">Questions, help with setup, or a payment issue? We reply to every message.</p>
-  <div class="cta" style="justify-content:center"><a class="btn" href="mailto:s.priyanshu.coder1@gmail.com" data-i18n="sup_btn">Email support</a></div>
-</div></section>
-
-<div class="wrap"><div class="disclaimer" style="margin:0 auto 40px" data-i18n="disc"><b>Independent utility.</b> Sawari Saathi is not owned by, endorsed by, or affiliated with Rapido or any ride-hailing company. All product names, logos and trademarks belong to their respective owners and are used only to describe compatibility. You are responsible for your use of the app and for following your ride platform's terms and local laws.</div></div>
+<div class="wrap"><div class="disclaimer" style="margin:0 auto 40px" data-i18n="disc"><b>Independent utility.</b> Sawari Saathi is not owned by, endorsed by, or affiliated with Rapido or any ride-hailing company. All product names, logos and trademarks belong to their respective owners and are used only to describe compatibility (nominative fair use). You are responsible for your use of the app and for following your ride platform's terms and local laws.</div></div>
 </main>
 
 <footer><div class="wrap">
   <div class="fcols">
-    <div><h4 data-i18n="foot_product">Product</h4><a href="#features" data-i18n="nav_features">Features</a><a href="#pricing" data-i18n="nav_pricing">Pricing</a><a href="#faq" data-i18n="nav_faq">FAQ</a><a href="https://github.com/dev-priyanshu15/dabao-clicker-builds/releases/latest" data-i18n="nav_download">Download</a></div>
-    <div><h4 data-i18n="foot_legal">Legal</h4><a href="privacy.html" data-i18n="foot_privacy">Privacy Policy</a><a href="terms.html" data-i18n="foot_terms">Terms &amp; Conditions</a><a href="refund.html" data-i18n="foot_refund">Refund Policy</a></div>
-    <div><h4 data-i18n="foot_contact">Contact</h4><a href="mailto:s.priyanshu.coder1@gmail.com">s.priyanshu.coder1@gmail.com</a></div>
+    <div><h4 data-i18n="foot_product">Product</h4><a href="/features.html" data-i18n="nav_features">Features</a><a href="/pricing.html" data-i18n="nav_pricing">Pricing</a><a href="/faq.html" data-i18n="nav_faq">FAQ</a><a href="/download.html" data-i18n="nav_download">Download</a></div>
+    <div><h4 data-i18n="foot_legal">Legal</h4><a href="/privacy.html" data-i18n="foot_privacy">Privacy Policy</a><a href="/terms.html" data-i18n="foot_terms">Terms &amp; Conditions</a><a href="/refund.html" data-i18n="foot_refund">Refund Policy</a></div>
+    <div><h4 data-i18n="foot_contact">Contact</h4><a href="mailto:s.priyanshu.coder1@gmail.com">s.priyanshu.coder1@gmail.com</a><a href="/support.html" data-i18n="nav_support">Support</a></div>
   </div>
   <p>© 2026 Sawari Saathi. Operated by Priyanshu Singh (proprietor). Udyam UDYAM-JH-20-0154309, India.</p>
 </div></footer>
 
-<script src="i18n.js"></script>
+<script src="/i18n.js"></script>
 </body>
 </html>
