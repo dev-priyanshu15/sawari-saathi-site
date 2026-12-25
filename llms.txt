@@ -5,7 +5,7 @@
 ## Key facts
 
 - Platform: Android 8.0 and above (Android only).
-- Pricing: first 10 rides free (no card, no payment), then prepaid plans — ₹8 per day, ₹55 per week, ₹199 per month. No saved card and no auto-renewal. Payments processed by Razorpay.
+- Pricing: first 10 rides free (no card, no payment), then prepaid plans — ₹5 per day, ₹35 per week, ₹149 per month (launch price for the first 1000 customers). No saved card and no auto-renewal. Payments processed by Razorpay.
 - Privacy: reads only the booking card while switched on, and only from the driver apps the user enables. Phone numbers, OTPs and payment details are removed on the phone before anything is stored. No location permission is requested.
 - Control: a Monitor mode lets the driver watch what it would accept or skip before it ever taps; the driver switches to Active only when ready. It never hides itself and can be turned off any time from Android Accessibility settings.
 - Languages: works in many Indian languages.
@@ -13,16 +13,16 @@
 
 ## Pages
 
-- [Home](https://sawari-saathi-site.vercel.app/): overview and how it works.
-- [Features](https://sawari-saathi-site.vercel.app/features.html): every rule and the 3-step setup.
-- [Why Sawari Saathi](https://sawari-saathi-site.vercel.app/why.html): comparison and principles.
-- [Pricing](https://sawari-saathi-site.vercel.app/pricing.html): free trial and day/week/month plans.
-- [FAQ](https://sawari-saathi-site.vercel.app/faq.html): privacy, payment, install warning, screen-off mode, refunds.
-- [Download](https://sawari-saathi-site.vercel.app/download.html): direct Android APK and install steps.
-- [Support](https://sawari-saathi-site.vercel.app/support.html): how to get help.
+- [Home](https://sawarisaathi.in/): overview and how it works.
+- [Features](https://sawarisaathi.in/features.html): every rule and the 3-step setup.
+- [Why Sawari Saathi](https://sawarisaathi.in/why.html): comparison and principles.
+- [Pricing](https://sawarisaathi.in/pricing.html): free trial and day/week/month plans.
+- [FAQ](https://sawarisaathi.in/faq.html): privacy, payment, install warning, screen-off mode, refunds.
+- [Download](https://sawarisaathi.in/download.html): direct Android APK and install steps.
+- [Support](https://sawarisaathi.in/support.html): how to get help.
 
 ## Legal
 
-- [Privacy Policy](https://sawari-saathi-site.vercel.app/privacy.html)
-- [Terms & Conditions](https://sawari-saathi-site.vercel.app/terms.html)
-- [Refund Policy](https://sawari-saathi-site.vercel.app/refund.html)
+- [Privacy Policy](https://sawarisaathi.in/privacy.html)
+- [Terms & Conditions](https://sawarisaathi.in/terms.html)
+- [Refund Policy](https://sawarisaathi.in/refund.html)

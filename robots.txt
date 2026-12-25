@@ -1,4 +1,4 @@
-# Sawari Saathi — https://sawari-saathi-site.vercel.app
+# Sawari Saathi — https://sawarisaathi.in
 User-agent: *
 Allow: /
 
@@ -14,4 +14,4 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://sawari-saathi-site.vercel.app/sitemap.xml
+Sitemap: https://sawarisaathi.in/sitemap.xml

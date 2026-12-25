@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="108" height="108">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="108" height="108" role="img" aria-label="Sawari Saathi">
   <rect width="108" height="108" rx="24" fill="#0F0D0C"/>
-  <g transform="translate(21,21) scale(0.66)">
+  <g transform="translate(21,21) scale(0.66)" stroke-linejoin="round" stroke-linecap="round">
     <path fill="#C25300" d="M14,73 a36,15 0 1,0 72,0 a36,15 0 1,0 -72,0 Z"/>
     <path fill="#FF7A1A" d="M14,65 a36,15 0 1,0 72,0 a36,15 0 1,0 -72,0 Z"/>
     <path fill="#FFF8F0" stroke="#0F0D0C" stroke-width="3.5" d="M44,62 C40,54 42,44 50,42 L76,8 L92,18 L62,56 C58,63 48,66 44,62 Z"/>
