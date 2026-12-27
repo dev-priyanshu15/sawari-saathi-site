@@ -21,6 +21,14 @@
 - [Download](https://sawarisaathi.in/download.html): direct Android APK and install steps.
 - [Support](https://sawarisaathi.in/support.html): how to get help.
 
+## Guides
+
+- [Captain Guides](https://sawarisaathi.in/guides): index of practical Rapido captain guides (Hinglish).
+- [Rapido ride filter kaise kare](https://sawarisaathi.in/rapido-ride-filter-kaise-kare): how to filter rides by type, fare, pickup and trip distance.
+- [Rapido kamai kaise badhaye](https://sawarisaathi.in/rapido-kamai-kaise-badhaye): 7 practical tips to earn more.
+- [Door wali pickup kaise chhode](https://sawarisaathi.in/rapido-door-pickup-kaise-chhode): skip far pickups with a distance rule.
+- [Rapido auto accept app kya hai](https://sawarisaathi.in/rapido-auto-accept-app-kya-hai): what it is, how it differs from a blind auto-clicker, and safe use.
+
 ## Legal
 
 - [Privacy Policy](https://sawarisaathi.in/privacy.html)
